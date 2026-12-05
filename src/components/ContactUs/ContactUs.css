@@ -1,0 +1,17 @@
+.single_info-box{
+    background: #130f2a ;
+    padding: 20px;
+    border-radius: 5px;
+    border-bottom: 1px solid #7865ff;
+    margin-bottom: 15px;
+}
+.single_info-box p{
+    font-weight: 300;
+    margin-top: 10px;
+    font-size: 0.9rem;
+    margin-bottom: 0;
+
+}
+.single_info-box h6{
+    font-size: 1.1rem;
+}

@@ -1,0 +1,30 @@
+.skills_wrapper{
+    background: #130f2a;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1.5px solid #6751b9;
+}
+.skill_bar{
+    height: 5px;
+    width: 100%;
+    position: relative;
+   background: #c1ceff;
+   border-radius: 50px;
+   z-index: 999;
+}
+.skill_bar-percentage{
+    background: #7865ff;
+    height: 5px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 50px;
+    
+}
+.skill_title span{
+ color: #7865ff;
+}
+.skill_title{
+    margin-bottom: 10px;
+}

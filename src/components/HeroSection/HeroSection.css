@@ -1,0 +1,50 @@
+.btn{
+    background: linear-gradient(90deg,#a892fe 0%, #8064e8 100%);
+    color: #fff;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    font-size: .9rem;
+    padding: 7px 25px;
+}
+.btn:hover{
+    background: transparent;
+    color: #7865ff;
+}
+.hire_btn a{
+    text-decoration: none;
+}
+.hire_btn{
+    background: #fff;
+    color: #0e1b31;
+
+}
+.hire_btn:hover{
+    background: #130f2a;
+    color: #fff;
+
+}
+
+.hero_img{
+   width: 400px;
+   height: 400px; 
+   border-radius: 50px;
+   background: #130f2a;
+   margin-left: auto;
+   
+}
+.hero_img img{
+    margin-top: -80px;
+}
+.hero_section{
+    padding-top: 200px;
+}
+@media (max-width:768px) {
+    .hero_content{
+        padding: 10px;
+    }
+    .hero_img{
+        margin: 0 auto;
+        margin-top: 20px;
+    }
+}

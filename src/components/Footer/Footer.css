@@ -1,0 +1,20 @@
+.Footer_top{
+    border-top: 1px solid #7765ff85;
+     padding-top: 20px;
+}
+.Footer_top p{
+    
+    font-size: 15px;
+   
+}
+
+
+
+.bar{
+    font-size: 15px;
+    width: 30px !important;
+    height: 30px !important;
+    color: #7765ff85;
+    margin-top: -65px;
+  
+  }

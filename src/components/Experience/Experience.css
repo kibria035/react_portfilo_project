@@ -1,0 +1,54 @@
+.sigle_experience-container {
+  padding: 20px;
+  background: #130f2a;
+  border-radius: 10px;
+  border: 1.5px solid #6751b9;
+}
+
+.sigle_experience {
+  position: relative;
+  padding: 20px 30px;
+  z-index: 1;
+  margin-left: 20px; /* Add space for the line & icon */
+  margin-bottom: 30px;
+}
+
+.sigle_experience::before {
+  position: absolute;
+  top: 0;
+  left: -20px; /* Move left to make room for icon */
+  width: 2px;
+  height: 100%;
+  content: '';
+  background: #7865ff;
+  z-index: 0; /* Behind the content */
+}
+
+.experience_icon {
+  position: absolute;
+  top: 7px;
+  left: -27px; /* Align with the line */
+  background: #130f2a;
+  padding: 5px;
+  border-radius: 50%;
+  color: #7865ff;
+  font-size: 1.2rem;
+  z-index: 2;
+}
+
+.sigle_experience h6 {
+  font-size: 0.8rem;
+  opacity: 75%;
+  font-weight: 300;
+}
+
+.sigle_experience h5 {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+.sigle_experience p {
+  font-weight: 300;
+  line-height: 30px;
+  font-size: 0.9rem;
+}

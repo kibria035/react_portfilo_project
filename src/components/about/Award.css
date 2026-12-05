@@ -1,0 +1,26 @@
+
+.single_award{
+background: #130f2a;
+padding: 20px;
+border-radius: 10px;
+border: 1.5px solid #6751b9;
+cursor: pointer;
+}
+.single_award:hover{
+ border-bottom:  4px solid #7865ff;
+}
+
+.award_item{
+   width: 47%;
+   margin-bottom: 15px;
+}
+.award_title span{
+font-weight: 400 !important;
+color: #fff;
+opacity: 70% !important;
+font-size: .8rem;
+}
+.award_yea{
+    color: #fff;
+    margin-bottom: 15px;
+}

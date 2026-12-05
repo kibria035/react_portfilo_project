@@ -1,0 +1,39 @@
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #132347;
+  border-radius: 5px;
+  color: #fff;
+  background: #7865ff;
+  overflow: hidden;
+}
+
+.custom-table th,
+.custom-table td {
+  padding: 1rem;
+  font-size: 1rem;
+  text-align: left;
+  color: #fff;
+   background: #130f2a;
+}
+
+.custom-table thead {
+  background: #7865ff !important;
+  color: #fff;
+}
+
+.custom-table td {
+  font-size: 0.9rem;
+  color: #fff;
+  font-weight: 500;
+}
+
+.custom-table  tbody tr:nth-child(even) {
+    background: #102048;
+  }
+  
+
+
+
+
